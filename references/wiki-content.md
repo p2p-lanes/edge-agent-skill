@@ -4,9 +4,9 @@ Source: https://edgecity.notion.site/Edge-City-India-2026-Wiki-038d45cdfc5983c7a
 
 Source type: wiki
 
-Source updated: 2026-10-23T06:22:03.505Z
+Source updated: 2026-10-26T04:13:05.938Z
 
-Last content change indexed: 2026-10-23T06:28:20.761Z
+Last content change indexed: 2026-10-26T04:13:19.774Z
 
 ---
 
@@ -27,6 +27,8 @@ Edge City India 2026 is a 3 week-long popup village (October 11 - November 1) in
 - **[Community Calendar](https://portal.edgecity.live/portal/edge-india/events)****:** browse all events of Edge City India 2026 here. Once you have a ticket, you can create and host your own sessions too.
 
 - **[Edge City India 2026 Blog](https://edgecityindia2026.substack.com/)****:** Search through this if you have further questions!
+
+- **[Share feedback on Edge City India](https://app.notion.com/p/6ff34bfc6c0a44daa9be8899d2debe53)**: Tell us what’s working and what we could improve. Name and contact details are optional.
 
 ---
 
