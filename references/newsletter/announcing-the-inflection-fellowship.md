@@ -4,9 +4,9 @@ Source: https://edgecityindia2026.substack.com/p/announcing-the-inflection-fello
 
 Source type: newsletter
 
-Published: 2026-08-04T17:52:58.000Z
+Source updated: 2026-08-05T12:12:47.057Z
 
-Last content change indexed: 2026-09-30T21:31:09.778Z
+Last content change indexed: 2026-12-01T02:26:59.484Z
 
 ---
 
@@ -21,8 +21,6 @@ _**Please share our announcements on [X](https://x.com/JoinEdgeCity/status/20847
 ](https://substackcdn.com/image/fetch/$s_!Xixe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c392082-be30-4686-a562-0ed52128a65f_1280x707.png)
 
 The Inflection Fellowship is a fully funded programme that empowers exceptional builders under the age of 25 who are dedicated to accelerating human flourishing across frontier tech, science, and society. It is organized by [Edge City](https://www.edgecity.live/) and [Long Journey](https://www.longjourney.vc/).
-
-Thanks for reading Edge City India 2026! Subscribe for free to receive new posts and support my work.
 
 This is the second Inflection Fellowship cohort of 2026, following Edge Esmeralda in California. This time we are heading to India. Apply [here](https://edgecity.notion.site/3a5d45cdfc598090b52cecd6b33a5ce6).
 
@@ -137,5 +135,3 @@ _For funding or collaboration inquiries, email_ [grants@edgecity.live](mailto:gr
 5.  **What have previous fellows said about their experience?**
 
     See some of their testimonials [here](https://docs.google.com/document/d/19f2ns57edWtBRgE-17W4DSp1ruiOg_g555XBC2_Colk/edit?usp=sharing).
-
-Thanks for reading Edge City India 2026! Subscribe for free to receive new posts and support my work.

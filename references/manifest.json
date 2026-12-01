@@ -63,9 +63,9 @@
       "title": "Announcing the Inflection Fellowship 2026 at Edge City India",
       "url": "https://edgecityindia2026.substack.com/p/announcing-the-inflection-fellowship",
       "kind": "newsletter",
-      "published": "2026-08-04T17:52:58.000Z",
-      "hash": "667934669f11e17457be0b3e824206cef633cf693df305876185404042c99cd5",
-      "indexed": "2026-09-30T21:31:09.778Z"
+      "updated": "2026-08-05T12:12:47.057Z",
+      "hash": "b4254367c70f16d07610ce41de30c06c53e4448388f1464f7f1c2f67dabc8b84",
+      "indexed": "2026-12-01T02:26:59.484Z"
     },
     {
       "path": "newsletter/bring-your-family-to-edge-city-india.md",
@@ -148,6 +148,16 @@
       "author": "Taylor Lamprecht",
       "hash": "cde32ceb97f64150da7d5ef653b3dbecf4677f66c3b395c3d18cb0dcdba9fc27",
       "indexed": "2026-09-30T21:31:09.778Z"
+    },
+    {
+      "path": "newsletter/recap-the-inflection-fellowship-at.md",
+      "title": "Recap: The Inflection Fellowship at Edge City India 2026",
+      "url": "https://edgecityindia2026.substack.com/p/recap-the-inflection-fellowship-at",
+      "kind": "newsletter",
+      "published": "2026-12-01T02:15:39.000Z",
+      "author": "Timour Kosters",
+      "hash": "5a11c3a080da30b85160de0f513bf2c52530a932b88f250765a70c4640e528c0",
+      "indexed": "2026-12-01T02:26:59.484Z"
     },
     {
       "path": "newsletter/the-community-calendar.md",
