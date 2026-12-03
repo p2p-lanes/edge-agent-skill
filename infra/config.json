@@ -7,5 +7,6 @@
   "functionName": "edge-india-public-indexer",
   "projectName": "edge-india-reference-refresh",
   "scheduleGroup": "edge-india-reference-refresh",
-  "scheduleName": "edge-india-refresh-15m"
+  "scheduleName": "edge-india-reference-refresh",
+  "scheduleExpression": "rate(6 hours)"
 }

@@ -88,7 +88,7 @@ export const refreshTemplate = {
     } },
     Schedule: { Type: "AWS::Scheduler::Schedule", Properties: {
       Name: config.scheduleName, GroupName: ref("ScheduleGroup"), State: ref("ScheduleState"),
-      ScheduleExpression: "rate(15 minutes)", ScheduleExpressionTimezone: "UTC", FlexibleTimeWindow: { Mode: "OFF" },
+      ScheduleExpression: config.scheduleExpression, ScheduleExpressionTimezone: "UTC", FlexibleTimeWindow: { Mode: "OFF" },
       Target: { Arn: sub("arn:${AWS::Partition}:scheduler:::aws-sdk:codebuild:startBuild"), RoleArn: arn("SchedulerRole"),
         Input: JSON.stringify({ ProjectName: config.projectName }), DeadLetterConfig: { Arn: arn("DeliveryQueue") },
         RetryPolicy: { MaximumRetryAttempts: 0, MaximumEventAgeInSeconds: 900 } },

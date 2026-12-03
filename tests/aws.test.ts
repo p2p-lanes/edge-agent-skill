@@ -48,7 +48,7 @@ describe("Lambda snapshot generation", () => {
 describe("dedicated AWS infrastructure", () => {
   test("has disabled-by-default scheduling, bounded retries, and single concurrency", () => {
     expect(refreshTemplate.Parameters.ScheduleState.Default).toBe("DISABLED");
-    expect(refreshTemplate.Resources.Schedule.Properties.ScheduleExpression).toBe("rate(15 minutes)");
+    expect(refreshTemplate.Resources.Schedule.Properties.ScheduleExpression).toBe("rate(6 hours)");
     expect(refreshTemplate.Resources.Schedule.Properties.Target.RetryPolicy.MaximumRetryAttempts).toBe(0);
     expect(JSON.parse(refreshTemplate.Resources.Schedule.Properties.Target.Input)).toEqual({ ProjectName: "edge-india-reference-refresh" });
     expect(refreshTemplate.Resources.Schedule.Properties.Target.DeadLetterConfig).toBeDefined();
