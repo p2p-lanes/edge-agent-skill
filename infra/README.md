@@ -5,7 +5,7 @@ Configuration: [`config.json`](./config.json). Region `us-east-2`; repository `p
 ## Architecture
 
 ```text
-EventBridge Scheduler: rate(15 minutes)
+EventBridge Scheduler: rate(6 hours)
   → CodeBuild: fresh main checkout via existing CodeConnections GitHub App
   → Lambda: Bun 1.4.2, ARM64, provided.al2023, 512 MB, 180s timeout
   → CodeBuild: validated reference-only commit and fast-forward push
@@ -77,7 +77,7 @@ bun run aws:enable
 
 # Inspect schedule
 aws scheduler get-schedule --region us-east-2 \
-  --group-name edge-india-reference-refresh --name edge-india-refresh-15m
+  --group-name edge-india-reference-refresh --name edge-india-reference-refresh
 
 # List recent attempts
 aws codebuild list-builds-for-project --region us-east-2 \

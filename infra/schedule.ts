@@ -31,5 +31,5 @@ if (currentState === state) {
   await Bun.write(path, JSON.stringify(parameters));
   await aws(["cloudformation", "update-stack", ...region, "--stack-name", config.stack, "--use-previous-template", "--capabilities", "CAPABILITY_IAM", "--parameters", `file://${path}`]);
   await aws(["cloudformation", "wait", "stack-update-complete", ...region, "--stack-name", config.stack]);
-  console.log(`Schedule ${state}: ${config.scheduleName}, rate(15 minutes).`);
+  console.log(`Schedule ${state}: ${config.scheduleName}, ${config.scheduleExpression}.`);
 }

@@ -35,6 +35,6 @@ Default to Bun:
 
 ## AWS migration status
 
-Production refresh is enabled in `us-east-2` with EventBridge Scheduler (`rate(15 minutes)`), a dedicated CodeBuild publisher, and Bun in Lambda. Activation, real scheduled delivery, and GitHub writing were verified on October 5, 2026; see `infra/deployment-status.json`. CI remains offline validation only. Treat that file as a verification snapshot, not live status; inspect AWS for current operation.
+Production refresh is enabled in `us-east-2` with EventBridge Scheduler (`rate(6 hours)`), a dedicated CodeBuild publisher, and Bun in Lambda. Activation, real scheduled delivery, and GitHub writing were verified on October 5, 2026; see `infra/deployment-status.json`. CI remains offline validation only. Treat that file as a verification snapshot, not live status; inspect AWS for current operation.
 
 The target is EventBridge Scheduler → dedicated CodeBuild project → Lambda with Bun → CodeBuild publication to this repository. Reuse the existing AWS Connector via project-specific CodeConnections authentication; never replace account-level CodeBuild credentials or modify existing pipelines. Lambda must have no GitHub credentials. IAM roles must be dedicated and resource-scoped. Do not activate scheduling or claim publication is live until deployment and authenticated writing are verified. Never force-push over concurrent human changes.

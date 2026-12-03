@@ -53,7 +53,7 @@ describe("standalone India skill distribution", () => {
     expect(skill).not.toContain("GEO_BROWSER_PLACEHOLDER");
     expect(skill).not.toContain("## 3. Index Network");
     expect(skill).not.toContain("## 4. Geo Browser");
-    expect(skill).toContain("References refresh every 15 minutes on a best-effort AWS schedule");
+    expect(skill).toContain("References refresh every 6 hours on a best-effort AWS schedule");
     expect(skill).toContain("Check the repository README and refresh execution logs for automation status");
   });
 });
