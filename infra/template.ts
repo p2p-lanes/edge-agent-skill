@@ -94,17 +94,17 @@ export const refreshTemplate = {
         RetryPolicy: { MaximumRetryAttempts: 0, MaximumEventAgeInSeconds: 900 } },
     } },
     SchedulerFailureAlarm: { Type: "AWS::CloudWatch::Alarm", Properties: {
-      AlarmName: "edge-india-refresh-scheduler-errors", Namespace: "AWS/Scheduler", MetricName: "TargetErrorCount",
+      AlarmName: "edge-india-refresh-scheduler-errors", AlarmActions: [config.alarmTopicArn], Namespace: "AWS/Scheduler", MetricName: "TargetErrorCount",
       Dimensions: [{ Name: "ScheduleGroup", Value: ref("ScheduleGroup") }], Statistic: "Sum", Period: 900,
       EvaluationPeriods: 1, Threshold: 1, ComparisonOperator: "GreaterThanOrEqualToThreshold", TreatMissingData: "notBreaching",
     } },
     BuildFailureAlarm: { Type: "AWS::CloudWatch::Alarm", Properties: {
-      AlarmName: "edge-india-refresh-build-failures", AlarmDescription: "India refresh failed; valid references remain published. Inspect dedicated CodeBuild logs.",
+      AlarmName: "edge-india-refresh-build-failures", AlarmActions: [config.alarmTopicArn], AlarmDescription: "India refresh failed; valid references remain published. Inspect dedicated CodeBuild logs.",
       Namespace: "AWS/CodeBuild", MetricName: "FailedBuilds", Dimensions: [{ Name: "ProjectName", Value: ref("Publisher") }],
       Statistic: "Sum", Period: 900, EvaluationPeriods: 1, Threshold: 1, ComparisonOperator: "GreaterThanOrEqualToThreshold", TreatMissingData: "notBreaching",
     } },
     LambdaFailureAlarm: { Type: "AWS::CloudWatch::Alarm", Properties: {
-      AlarmName: "edge-india-indexer-errors", Namespace: "AWS/Lambda", MetricName: "Errors",
+      AlarmName: "edge-india-indexer-errors", AlarmActions: [config.alarmTopicArn], Namespace: "AWS/Lambda", MetricName: "Errors",
       Dimensions: [{ Name: "FunctionName", Value: ref("Indexer") }], Statistic: "Sum", Period: 900,
       EvaluationPeriods: 1, Threshold: 1, ComparisonOperator: "GreaterThanOrEqualToThreshold", TreatMissingData: "notBreaching",
     } },

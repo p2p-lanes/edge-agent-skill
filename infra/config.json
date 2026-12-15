@@ -8,5 +8,6 @@
   "projectName": "edge-india-reference-refresh",
   "scheduleGroup": "edge-india-reference-refresh",
   "scheduleName": "edge-india-reference-refresh",
-  "scheduleExpression": "rate(6 hours)"
+  "scheduleExpression": "rate(6 hours)",
+  "alarmTopicArn": "arn:aws:sns:us-east-2:793516851693:francisco"
 }

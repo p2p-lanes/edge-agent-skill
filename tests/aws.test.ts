@@ -6,7 +6,7 @@ import { decodeSnapshot, snapshotDigest, validateSnapshot } from "../scripts/ref
 import { refreshSnapshot } from "../scripts/lambda-handler";
 import { EVENT } from "../scripts/sources";
 import { artifactsTemplate, refreshTemplate } from "../infra/template";
-import { indexerHash } from "../infra/code-hash";
+import { INDEXER_FILES, indexerHash } from "../infra/code-hash";
 
 const doc = { path: "wiki-content.md", title: "India wiki", kind: "wiki" as const, url: EVENT.wikiUrl, body: "Public India documentation, preserving travel and safety caveats. ".repeat(5) };
 const seed = buildReferenceFiles([doc], new Map(), "2026-10-05T10:00:00.000Z");
@@ -77,5 +77,12 @@ describe("dedicated AWS infrastructure", () => {
     const hash = await indexerHash(root);
     expect(hash).toMatch(/^[a-f0-9]{64}$/);
     expect(await indexerHash(root)).toBe(hash);
+  });
+  test("operational config changes do not invalidate the deployed indexer", () => {
+    expect(INDEXER_FILES).not.toContain("infra/config.json");
+  });
+  test("every alarm notifies the configured SNS topic", () => {
+    for (const alarm of ["SchedulerFailureAlarm", "BuildFailureAlarm", "LambdaFailureAlarm"] as const)
+      expect(refreshTemplate.Resources[alarm].Properties.AlarmActions).toEqual([expect.stringMatching(/^arn:aws:sns:us-east-2:\d{12}:.+/)]);
   });
 });

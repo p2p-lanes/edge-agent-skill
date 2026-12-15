@@ -20,8 +20,20 @@ await run(["chmod", "755", "dist/bootstrap"]);
 rmSync("dist/lambda.zip", { force: true });
 await run(["zip", "-q", "-j", "dist/lambda.zip", "dist/bootstrap"]);
 const region = ["--region", config.region];
-await aws(["cloudformation", "deploy", ...region, "--stack-name", config.artifactStack, "--template-file", "dist/artifacts.json", "--no-fail-on-empty-changeset", "--tags", "Project=edge-india-docs"]);
-const bucket = await aws(["cloudformation", "describe-stacks", ...region, "--stack-name", config.artifactStack, "--query", "Stacks[0].Outputs[?OutputKey==`Bucket`].OutputValue | [0]", "--output", "text"]);
+async function artifactBucket(): Promise<string> {
+  // The bucket is retained (DeletionPolicy: Retain) when its stack is deleted, and a
+  // new stack cannot recreate a bucket name that already exists. Reuse it in that case.
+  const account = await aws(["sts", "get-caller-identity", "--query", "Account", "--output", "text"]);
+  const retained = `edge-india-indexer-artifacts-${account}-${config.region}`;
+  const stackExists = await aws(["cloudformation", "describe-stacks", ...region, "--stack-name", config.artifactStack]).then(() => true, () => false);
+  if (!stackExists && await aws(["s3api", "head-bucket", ...region, "--bucket", retained]).then(() => true, () => false)) {
+    console.log(JSON.stringify({ event: "artifact-bucket-retained", bucket: retained }));
+    return retained;
+  }
+  await aws(["cloudformation", "deploy", ...region, "--stack-name", config.artifactStack, "--template-file", "dist/artifacts.json", "--no-fail-on-empty-changeset", "--tags", "Project=edge-india-docs"]);
+  return aws(["cloudformation", "describe-stacks", ...region, "--stack-name", config.artifactStack, "--query", "Stacks[0].Outputs[?OutputKey==`Bucket`].OutputValue | [0]", "--output", "text"]);
+}
+const bucket = await artifactBucket();
 const zipHash = createHash("sha256").update(Buffer.from(await Bun.file("dist/lambda.zip").arrayBuffer())).digest("hex");
 const key = `lambda/${zipHash}.zip`;
 await aws(["s3", "cp", "dist/lambda.zip", `s3://${bucket}/${key}`, ...region, "--sse", "AES256", "--only-show-errors"]);

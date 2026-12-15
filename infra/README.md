@@ -92,7 +92,7 @@ Useful events: `publisher-write-verified`, `refresh-generated`, `refresh-no-chan
 
 CodeBuild concurrency and Lambda reserved concurrency are both one. Builds time out after 10 minutes; Lambda after 180 seconds. Scheduler retries are disabled to avoid hidden duplicate attempts; the next scheduled run tries again.
 
-CloudWatch alarms `edge-india-refresh-build-failures`, `edge-india-indexer-errors`, and `edge-india-refresh-scheduler-errors` show failures in AWS. Failed scheduler deliveries go to the encrypted queue `edge-india-refresh-delivery-dlq` with 14-day retention; messages are not automatically replayed. They have **no email/paging action configured**; add a notification destination if needed. Logs and metrics remain useful even when source content does not change.
+CloudWatch alarms `edge-india-refresh-build-failures`, `edge-india-indexer-errors`, and `edge-india-refresh-scheduler-errors` show failures in AWS. Failed scheduler deliveries go to the encrypted queue `edge-india-refresh-delivery-dlq` with 14-day retention; messages are not automatically replayed. All three notify the SNS topic `alarmTopicArn` from [`config.json`](./config.json). Logs and metrics remain useful even when source content does not change.
 
 ## Costs and rollback
 

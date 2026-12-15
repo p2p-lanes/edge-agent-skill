@@ -10,7 +10,7 @@ const currentState = stack.Parameters.find((p: { ParameterKey: string }) => p.Pa
 if (state === "ENABLED" && currentState !== state) {
   const deployedHash = stack.Parameters.find((p: { ParameterKey: string }) => p.ParameterKey === "IndexerHash")?.ParameterValue;
   if (deployedHash !== await indexerHash()) throw new Error("Local indexer code does not match deployed Lambda");
-  const ids = JSON.parse(await aws(["codebuild", "list-builds-for-project", ...region, "--project-name", config.projectName, "--sort-order", "DESCENDING", "--output", "json"])).ids.slice(0, 20);
+  const ids = JSON.parse(await aws(["codebuild", "list-builds-for-project", ...region, "--project-name", config.projectName, "--sort-order", "DESCENDING", "--no-paginate", "--output", "json"])).ids.slice(0, 20);
   if (!ids.length) throw new Error("Run authenticated verification builds before enabling");
   const builds = JSON.parse(await aws(["codebuild", "batch-get-builds", ...region, "--ids", ...ids, "--output", "json"])).builds;
   // Pause/resume updates the stack, not the runtime. Require fresh verification

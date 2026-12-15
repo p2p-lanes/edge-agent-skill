@@ -43,7 +43,7 @@ export async function verify() {
   console.log(JSON.stringify({ event: "scheduled-proof-created", name, dateUTC: date }));
   try {
     for (let i = 0; i < 150; i++) {
-      const ids = JSON.parse(await aws(["codebuild", "list-builds-for-project", ...region, "--project-name", config.projectName, "--sort-order", "DESCENDING", "--output", "json"])).ids.slice(0, 10);
+      const ids = JSON.parse(await aws(["codebuild", "list-builds-for-project", ...region, "--project-name", config.projectName, "--sort-order", "DESCENDING", "--no-paginate", "--output", "json"])).ids.slice(0, 10);
       const rows = ids.length ? JSON.parse(await aws(["codebuild", "batch-get-builds", ...region, "--ids", ...ids, "--output", "json"])).builds : [];
       const scheduled = rows.find((row: { environment: { environmentVariables: { name: string; value: string }[] } }) => row.environment.environmentVariables.some(v => v.name === "REFRESH_TRIGGER" && v.value === nonce));
       if (scheduled) {
