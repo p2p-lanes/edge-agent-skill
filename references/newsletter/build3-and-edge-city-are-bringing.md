@@ -4,17 +4,15 @@ Source: https://edgecityindia2026.substack.com/p/build3-and-edge-city-are-bringi
 
 Source type: newsletter
 
-Published: 2026-08-06T15:20:20.000Z
+Source updated: 2026-08-06T15:20:48.008Z
 
-Last content change indexed: 2026-09-30T21:31:09.778Z
+Last content change indexed: 2026-12-15T12:49:18.375Z
 
 ---
 
 _We are so excited to share this one with you!_
 
 _Applications for build3’s Cohort 10 are open, and you can apply **[here](https://accelerator.build3.co/)**. The deadline is August 17th. If you’d rather just join us at Edge City India, you can apply **[here](https://www.edgecity.live/india26)**._
-
-Thanks for reading Edge City India 2026! Subscribe for free to receive new posts and support my work.
 
 _Know someone who'd be perfect for this cohort? Please send them this post. We’d love to see them in Goa._
 
@@ -111,5 +109,3 @@ We are so excited to collaborate with build3 and the incredible founders shaping
 ![](https://substackcdn.com/image/fetch/$s_!qwZ6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bd55b9d-7a82-4655-9242-dab0cccd9d3c_1200x675.jpeg)
 
 ](https://substackcdn.com/image/fetch/$s_!qwZ6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bd55b9d-7a82-4655-9242-dab0cccd9d3c_1200x675.jpeg)
-
-Thanks for reading Edge City India 2026! Subscribe for free to receive new posts and support my work.

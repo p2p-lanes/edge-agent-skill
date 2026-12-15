@@ -4,9 +4,9 @@ Source: https://edgecityindia2026.substack.com/p/the-future-arrives-locally
 
 Source type: newsletter
 
-Published: 2026-08-11T14:49:45.000Z
+Source updated: 2026-08-14T15:37:53.967Z
 
-Last content change indexed: 2026-09-30T21:15:43.517Z
+Last content change indexed: 2026-12-15T12:49:18.375Z
 
 ---
 

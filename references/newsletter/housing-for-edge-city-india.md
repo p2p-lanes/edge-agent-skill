@@ -4,9 +4,9 @@ Source: https://edgecityindia2026.substack.com/p/housing-for-edge-city-india
 
 Source type: newsletter
 
-Published: 2026-08-14T15:43:06.000Z
+Source updated: 2026-08-25T14:22:06.463Z
 
-Last content change indexed: 2026-09-30T21:31:09.778Z
+Last content change indexed: 2026-12-15T12:49:18.375Z
 
 ---
 
@@ -71,6 +71,10 @@ To book, **[go to this link](https://forms.fillout.com/t/eGE4xizEwbus)** and set
 -   **21 nights (full stay):** ₹8,650 (~$91) per night, ₹1,81,650 (~$1,903) total
 
 Rooms are booked per room, at double occupancy, and Superior, Deluxe, and Super Deluxe all come in at the same rate. Each room fits 2 adults plus 2 kids under 12, or 3 adults, and prices already include GST.
+
+![](https://substackcdn.com/image/fetch/$s_!1zko!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1aab0187-9f48-4cfc-a25f-08630bf5f519_1000x667.webp)![](https://substackcdn.com/image/fetch/$s_!UhcZ!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c5e8b96-a646-4201-b2d7-ed4cf56bca38_1600x1067.webp)![](https://substackcdn.com/image/fetch/$s_!uj-X!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd06abebd-493d-481f-a03a-de41d79a2e30_1600x1067.webp)
+
+![](https://substackcdn.com/image/fetch/$s_!5Tql!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b8b9c4d-ab22-4248-afff-76bcccdc3069_1600x1067.webp)![](https://substackcdn.com/image/fetch/$s_!d3P0!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bd173d5-3491-4054-8c69-f645bf202c1b_1600x1067.webp)![](https://substackcdn.com/image/fetch/$s_!cWAB!,w_474,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09a3b341-76b5-4a26-bd1c-73c08b6cc3f5_1600x1067.webp)
 
 * * *
 

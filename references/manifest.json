@@ -81,9 +81,18 @@
       "title": "build3 and Edge City are bringing something new for India's startup ecosystem",
       "url": "https://edgecityindia2026.substack.com/p/build3-and-edge-city-are-bringing",
       "kind": "newsletter",
-      "published": "2026-08-06T15:20:20.000Z",
-      "hash": "9ec22abe9d438188b37dca414e9ae6819192262a250d85910d6307c2159b6bf3",
-      "indexed": "2026-09-30T21:31:09.778Z"
+      "updated": "2026-08-06T15:20:48.008Z",
+      "hash": "82cf91294f2c40daba722c9e5272925b1cf61ac1ae3fc66495a1a417b4d57e1a",
+      "indexed": "2026-12-15T12:49:18.375Z"
+    },
+    {
+      "path": "newsletter/building-community-from-the-inside.md",
+      "title": "Building Community, From the Inside Out: Three Weeks at Edge City India",
+      "url": "https://edgecityindia2026.substack.com/p/building-community-from-the-inside",
+      "kind": "newsletter",
+      "published": "2026-12-07T15:15:37.000Z",
+      "hash": "003f05117ce8fc2860db892baad42c780713245a5f1b6949606059b9596eea20",
+      "indexed": "2026-12-15T12:49:18.375Z"
     },
     {
       "path": "newsletter/creative-residency-edge-city-modern.md",
@@ -93,6 +102,15 @@
       "published": "2026-08-20T19:21:10.000Z",
       "hash": "5ad49f131de18a3fa110651ffe9cf3014c400d83d7012c237a5501ca32f66057",
       "indexed": "2026-09-30T21:31:09.778Z"
+    },
+    {
+      "path": "newsletter/edge-city-india-3-weeks-in-review.md",
+      "title": "Edge City India: 3 Weeks in Review",
+      "url": "https://edgecityindia2026.substack.com/p/edge-city-india-3-weeks-in-review",
+      "kind": "newsletter",
+      "published": "2026-12-10T17:31:23.000Z",
+      "hash": "c2348745dfb8bb3a81c845219a707f56e01d57d8603b47e0c6ab8cb384ad2699",
+      "indexed": "2026-12-15T12:49:18.375Z"
     },
     {
       "path": "newsletter/getting-to-edge-city-india.md",
@@ -117,9 +135,19 @@
       "title": "Housing for Edge City India",
       "url": "https://edgecityindia2026.substack.com/p/housing-for-edge-city-india",
       "kind": "newsletter",
-      "published": "2026-08-14T15:43:06.000Z",
-      "hash": "c72fe6eec8e2850c452851d8370daa1413bd1169b852f7f7954d9234c742939b",
-      "indexed": "2026-09-30T21:31:09.778Z"
+      "updated": "2026-08-25T14:22:06.463Z",
+      "hash": "ac39ef8784df4e2516cfd69f0e707eeda5249a99e700317f946f9dcffeac6180",
+      "indexed": "2026-12-15T12:49:18.375Z"
+    },
+    {
+      "path": "newsletter/looking-for-the-latest-from-edge.md",
+      "title": "Looking for the latest from Edge City?",
+      "url": "https://edgecityindia2026.substack.com/p/looking-for-the-latest-from-edge",
+      "kind": "newsletter",
+      "published": "2026-12-14T17:09:33.000Z",
+      "author": "Timour Kosters",
+      "hash": "316fbbd4c958efd6b0dbac0f6affdc46cb8ebea5a0d6f60bacb75665d6556f9a",
+      "indexed": "2026-12-15T12:49:18.375Z"
     },
     {
       "path": "newsletter/meal-plans-at-edge-city-india.md",
@@ -182,9 +210,9 @@
       "title": "Announcing the Ground Floor Residency",
       "url": "https://edgecityindia2026.substack.com/p/the-future-arrives-locally",
       "kind": "newsletter",
-      "published": "2026-08-11T14:49:45.000Z",
-      "hash": "fb4dbb55c68cf3f692b81e015d1e571818d1de811c38c02134f0e571f2ce9794",
-      "indexed": "2026-09-30T21:15:43.517Z"
+      "updated": "2026-08-14T15:37:53.967Z",
+      "hash": "dd417e9872c85130e07e7917c9c3a12b6c94b6d7472926071b59db13fc779766",
+      "indexed": "2026-12-15T12:49:18.375Z"
     },
     {
       "path": "newsletter/the-road-to-edge-backroad-farm-caravan.md",
