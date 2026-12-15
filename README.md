@@ -27,7 +27,7 @@ bun run index
 
 ### Automatic refresh status
 
-**Automatic refresh is enabled on AWS, every 6 hours on a best-effort schedule.** Activation was verified on October 5, 2026, including a genuine EventBridge-triggered refresh and an actual automated reference commit. This is not a freshness guarantee; inspect the current schedule state and execution logs. Verification details are in [`infra/deployment-status.json`](./infra/deployment-status.json).
+**Automatic refresh is enabled on AWS, every 6 hours on a best-effort schedule.** Activation was last verified on December 15, 2026, including a genuine EventBridge-triggered refresh and an actual automated reference commit. This is not a freshness guarantee; inspect the current schedule state and execution logs. Verification details are in [`infra/deployment-status.json`](./infra/deployment-status.json).
 
 The AWS implementation uses EventBridge Scheduler → a dedicated CodeBuild publisher → Bun in Lambda → CodeBuild publication to this repository. All documentary requests come from Lambda, not GitHub-hosted runners. The existing AWS Connector for GitHub installation in `p2p-lanes` is accessed through project-specific CodeConnections authentication; there is no new GitHub App, PAT, or stored GitHub private key. Existing pipelines and account-level CodeBuild credentials are not changed.
 

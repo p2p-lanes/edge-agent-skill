@@ -43,7 +43,7 @@ Run the complete verification sequence (write test, full refresh, and a real one
 bun run infra/verify.ts
 ```
 
-The one-time proof schedule auto-deletes and is also cleaned up on errors. The normal 15-minute schedule stays disabled throughout verification. For individual manual checks, first prove GitHub write access without modifying `main`: this creates and deletes a temporary `verify/edge-india-publisher-*` branch with an empty commit.
+The one-time proof schedule auto-deletes and is also cleaned up on errors. The regular rate schedule stays disabled throughout verification. For individual manual checks, first prove GitHub write access without modifying `main`: this creates and deletes a temporary `verify/edge-india-publisher-*` branch with an empty commit.
 
 ```bash
 aws codebuild start-build --region us-east-2 \
@@ -96,7 +96,7 @@ CloudWatch alarms `edge-india-refresh-build-failures`, `edge-india-indexer-error
 
 ## Costs and rollback
 
-CodeBuild is the main running cost: a 15-minute schedule starts about **96 builds/day**, and builds have a minimum billable duration. Lambda, Scheduler, S3 artifacts, logs, SQS, and alarms also have AWS charges. Review current regional pricing and your free-tier eligibility; this setup is not claimed to be free.
+CodeBuild is the main running cost: the 6-hour schedule starts about **4 builds/day**, and builds have a minimum billable duration. Lambda, Scheduler, S3 artifacts, logs, SQS, and alarms also have AWS charges. Review current regional pricing and your free-tier eligibility; this setup is not claimed to be free.
 
 Pause the schedule before rollback. Redeploy the previous code revision with its matching hash, run verification again, then enable. Do not force-push reference history or change shared connection installations, existing pipelines, or global source credentials.
 
