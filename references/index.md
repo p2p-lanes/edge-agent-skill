@@ -27,6 +27,7 @@ Timestamps below record the last indexed content change, not the latest successf
 | [Getting to Edge City India](./newsletter/getting-to-edge-city-india.md) | newsletter | 2026-08-31T17:34:29.000Z | 2026-09-30T21:31:09.778Z | Current source |
 | [Health and Wellbeing at Edge City India 2026](./newsletter/health-and-wellbeing-at-edge-city.md) | newsletter | 2026-09-30T15:34:57.000Z | 2026-10-10T12:28:21.961Z | Current source |
 | [Housing for Edge City India](./newsletter/housing-for-edge-city-india.md) | newsletter | — | 2026-12-15T12:49:18.375Z | Current source |
+| [Inside Anima House at Edge City India](./newsletter/inside-anima-house-at-edge-city-india.md) | newsletter | 2026-12-15T15:21:16.000Z | 2026-12-15T19:07:44.598Z | Current source |
 | [Looking for the latest from Edge City?](./newsletter/looking-for-the-latest-from-edge.md) | newsletter | 2026-12-14T17:09:33.000Z | 2026-12-15T12:49:18.375Z | Current source |
 | [Meal Plans at Edge City India](./newsletter/meal-plans-at-edge-city-india.md) | newsletter | 2026-10-07T14:45:17.000Z | 2026-10-08T15:43:22.446Z | Current source |
 | [Meet the Inflection Fellowship cohort at Edge City India 2026](./newsletter/meet-the-inflection-fellowship-cohort.md) | newsletter | 2026-09-28T15:16:08.000Z | 2026-09-30T21:15:43.517Z | Current source |
@@ -35,7 +36,7 @@ Timestamps below record the last indexed content change, not the latest successf
 | [The Community Calendar](./newsletter/the-community-calendar.md) | newsletter | 2026-10-08T09:55:33.000Z | 2026-10-08T09:58:22.660Z | Current source |
 | [The First Three Days at Edge City India](./newsletter/the-first-three-days-at-edge-city.md) | newsletter | 2026-10-09T08:38:38.000Z | 2026-10-09T18:58:18.226Z | Current source |
 | [Announcing the Ground Floor Residency](./newsletter/the-future-arrives-locally.md) | newsletter | — | 2026-12-15T12:49:18.375Z | Current source |
-| [The Road to Edge: Backroad Farm Caravan Experience](./newsletter/the-road-to-edge-backroad-farm-caravan.md) | newsletter | 2026-08-17T18:19:14.000Z | 2026-09-30T21:31:09.778Z | Current source |
+| [The Road to Edge: Backroad Farm Caravan Experience](./newsletter/the-road-to-edge-backroad-farm-caravan.md) | newsletter | — | 2026-12-15T19:07:44.598Z | Current source |
 | [Tickets for Edge City India 2026](./newsletter/tickets-for-edge-city-india-2026.md) | newsletter | — | 2026-10-11T13:13:15.962Z | Current source |
 | [Volunteer at Edge City India 2026](./newsletter/volunteer-at-edge-city-india-2026.md) | newsletter | — | 2026-11-16T17:27:02.126Z | Current source |
 | [Welcome to Edge City India](./newsletter/welcome-to-edge-city-india.md) | newsletter | — | 2026-10-08T09:58:22.660Z | Current source |

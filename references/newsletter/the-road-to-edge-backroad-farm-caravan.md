@@ -4,11 +4,9 @@ Source: https://edgecityindia2026.substack.com/p/the-road-to-edge-backroad-farm-
 
 Source type: newsletter
 
-Published: 2026-08-17T18:19:14.000Z
+Source updated: 2026-08-18T17:00:20.183Z
 
-Author: Taylor Lamprecht
-
-Last content change indexed: 2026-09-30T21:31:09.778Z
+Last content change indexed: 2026-12-15T19:07:44.598Z
 
 ---
 
