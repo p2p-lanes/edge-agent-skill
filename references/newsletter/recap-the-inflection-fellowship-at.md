@@ -8,11 +8,11 @@ Published: 2026-12-01T02:15:39.000Z
 
 Author: Timour Kosters
 
-Last content change indexed: 2026-12-01T02:26:59.484Z
+Last content change indexed: 2026-12-23T13:07:42.152Z
 
 ---
 
-_[Apply to be one of our Inflection Fellows for Edge City New York](https://edgecity.notion.site/423d45cdfc5981978c5af682e451bdd3?pvs=105), from May 15 to June 12, 2027. Applications close March 1, 2027._
+_[Apply to be one of our Inflection Fellows for Edge City New York](https://edgecity.notion.site/423d45cdfc5981978c5af682e451bdd3?pvs=105), from May 14 to June 13, 2027. Applications close March 1, 2027._
 
 ## Summary
 
@@ -20,7 +20,7 @@ From October 11 to November 1, six builders under 25 lived together in Mandrem, 
 
 They came from Mumbai, London, Bengaluru, Munich and Noida, and lived inside an Edge City of more than 400 founders, researchers, artists and builders. It was the first Inflection Fellowship in India and the second of 2026, after [Edge Esmeralda](https://edgeesmeralda2026.substack.com/p/recap-the-inflection-fellowship-at).
 
-The Inflection Fellowship is a fully funded program, organized by Edge City and [Long Journey Ventures](https://www.longjourney.vc/), for builders under 25 who are dedicated to accelerating human flourishing across frontier tech, science, and society. It rests on a simple belief: small, well-timed interventions in a builder’s formative years can become genuine inflection points.
+The Inflection Fellowship is a fully funded program, organized by Edge City and [Long Journey Ventures](https://www.longjourney.vc/), for builders 25 and under who are dedicated to accelerating human flourishing across frontier tech, science, and society. It rests on a simple belief: small, well-timed interventions in a builder’s formative years can become genuine inflection points.
 
 Special thanks to Long Journey for making this possible and backing the next generation of builders early. The program is also supported by proceeds from the auction of Jensen Huang’s leather jacket. Thank you, too, to the epic Edge participants, volunteers and team that created such a wonderful container in which our fellows can flourish.
 
@@ -204,7 +204,7 @@ This is the bet Long Journey and Edge City make together: find builders at an in
 
 ## What’s next
 
-The next Inflection Fellowship will take place in New York, at Edge City New York from May 15 to June 12, 2027. [Applications are open now](https://edgecity.notion.site/423d45cdfc5981978c5af682e451bdd3?pvs=105) for builders under 25 who are dedicated to accelerating human flourishing across frontier tech, science and society.
+The next Inflection Fellowship will take place in New York, at Edge City New York from May 14 to June 13, 2027. [Applications are open now](https://edgecity.notion.site/423d45cdfc5981978c5af682e451bdd3?pvs=105) for builders 25 and under who are dedicated to accelerating human flourishing across frontier tech, science and society.
 
 **Apply by March 1, 2027:** [HERE](https://edgecity.notion.site/423d45cdfc5981978c5af682e451bdd3?pvs=105)
 
