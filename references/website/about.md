@@ -4,7 +4,7 @@ Source: https://www.edgecity.live/about
 
 Source type: website
 
-Last content change indexed: 2026-09-30T21:28:06.827Z
+Last content change indexed: 2026-12-30T19:07:43.045Z
 
 ---
 
@@ -75,7 +75,7 @@ By creating “[**micro-exits**](https://vitalik.eth.limo/general/2024/08/21/plu
 ‍
 
 -   [**Edge City Denver \[Feb 26th - March 3rd\]**](https://edgecity.notion.site/Edge-City-Denver-0ce40f712d004c909e3d0b2a64718c36?pvs=74)**:** A week-long gathering during ETHDenver. We partnered with leading organizations, including Stanford Blockchain and Uniswap Foundation, to host programming on topics ranging from protocol governance to decentralized AI. This was a soft-launch event to introduce more folks in the community to the concept of popup villages. We had 3,000 participants throughout the week.
--   [**Edge Esmeralda 2024 \[June 2nd - June 29th\]**](https://edgeesmeralda.com/2024)**:** A monthlong popup village in Northern California. This event helped expose the SF community to the movement we’re building with Edge City. We had 1,300 people visit, with 300 full-time residents, and 25 emergent programs. [Read the recap here](https://blog.edgeesmeralda.com/p/edge-esmeralda-2024-recap).
+-   [**Edge Esmeralda 2024 \[June 2nd - June 29th\]**](https://edgeesmeralda.com/2024)**:** A monthlong popup village in Northern California. This event helped expose the SF community to the movement we’re building with Edge City. We had 1,300 people visit, with 300 full-time residents, and 25 emergent programs. [Read the recap here](https://edgeesmeralda.substack.com/p/edge-esmeralda-2024-recap).
 -   [**Crecimiento \[Aug 6th - Sep 6th\]**](https://aleph.crecimiento.build/)**:** A monthlong popup village in Argentina. We incubated this initiative, which was the beginning of a long-term movement of founders, builders, investors, regulators, & government building crypto-enabled solutions to transform Argentina into an international technology hub that drives innovation and brings financial freedom and prosperity to millions of Argentines.
 -   [**Edge City Lanna \[Oct 10th - Nov 10th\]**](https://www.edgecity.live/lanna)**:** A monthlong popup village in Thailand. We brought 700 people together for a village in beautiful Chiang Mai, Thailand. It was an environment focused on human flourishing, for folks to come together and explore multidisciplinary and multicultural collaboration. [Read the recap here](https://edgecitylanna.substack.com/p/1da04873-f9e9-4ccc-8645-50e54281f4a3?postPreview=paid&updated=2024-11-20T21%3A12%3A13.587Z&audience=everyone&free_preview=false&freemail=true).
 
@@ -149,6 +149,8 @@ Edge City creates impact in three key areas:
     We will demonstrate new models for community living. Popup villages are real-life laboratories for new decision-making and organizational models, allowing us to try innovative governance and community designs.
 
 ![](https://cdn.prod.website-files.com/65b2cb5abdecf7cd7747e170/65fab71ceb81309a69541877_kuri%203.avif)
+
+[Featured in Prospect: “Future perfect”](https://www.prospectmagazine.co.uk/ideas/technology/75960/future-perfect-tech-utopia-ai)
 
 ## The Team\
 

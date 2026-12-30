@@ -4,7 +4,7 @@ Source: https://www.edgecity.live/india26
 
 Source type: website
 
-Last content change indexed: 2026-11-07T23:57:02.153Z
+Last content change indexed: 2026-12-30T19:07:43.045Z
 
 ---
 
@@ -150,7 +150,7 @@ How to attend?
 \
 **Step 2**: We review applications on a rolling basis and follow up with next steps. Tickets are live now\
 \
-**Step 3:** Get [your accommodation](https://forms.fillout.com/t/eGE4xizEwbus) and flights (+ [visa](https://www.edgecity.live/india26#) if needed), and we'll see you in Goa!
+**Step 3:** Get [your accommodation](https://forms.fillout.com/t/eGE4xizEwbus) and flights (+ [visa](https://indianvisaonline.gov.in/) if needed), and we'll see you in Goa!
 
 ## GALLERY
 
@@ -460,7 +460,7 @@ LEARN MORE
 
 ![](https://cdn.prod.website-files.com/65b2cb5abdecf7cd7747e170/6a3427fe3fc94619dde9fcf9_arrow.png)
 
-](https://cimc.ai/events/ambhasi-residency)
+](https://edgecityindia2026.substack.com/p/ambhasi-a-consciousness-x-ai-research)
 
 ![Edge City India Creator Residency artwork featuring cameras, a microphone, creators, and Goa architecture](https://cdn.prod.website-files.com/65b2cb5abdecf7cd7747e170/6aa838e640d24242eaf6e535_Residency%20Card%20Odin%208%201.avif)
 
@@ -665,6 +665,8 @@ Edge City India is a three-week popup village on the beaches of Mandrem, North G
 ‍
 
 We'll gather hundreds of founders, builders, researchers, scientists, and creatives to live, work, and build together: coworking, daily programming and salons, 8 to 10 focused residencies, and a rhythm of movement, good food, and community. It's our first village in India, and the next chapter in Edge City's journey of building a global community.
+
+[Prospect reported from Edge City India: “Future perfect”](https://www.prospectmagazine.co.uk/ideas/technology/75960/future-perfect-tech-utopia-ai)
 
 Why Goa?
 
